@@ -1,5 +1,8 @@
 # mOxie
 
+> [!IMPORTANT]
+> This repository has moved. mOxie is now part of the Plupload monorepo: https://github.com/moxiecode/plupload. This repo is no longer maintained.
+
 mOxie is combined name for XHR2 and File API pollyfills that we've extracted from [Plupload](https://github.com/moxiecode/plupload) in order to make it more flexible and give it opportunity for further growth. But now that pollyfills are separate, they can be used independently.
 
 XHR2 and File API pollyfills are multi-runtime, which means that they will fallback to Flash and SilverLight (additionally there's Java runtime in production) or even "good old" HTML4, when there are no HTML5 capabilities found in current browser.
